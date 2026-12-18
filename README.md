@@ -1,6 +1,12 @@
 [English](README.md) | [한국어](docs/readme/README.ko.md)
 
-# Live Captions Rain
+<div align="center">
+  <img src="docs/assets/app-icon.png" width="88" alt="Live Captions Rain" />
+  <h1>Live Captions Rain</h1>
+  <p>Watch words fall from live captions and pile up on your desktop.</p>
+  <p>Supported system | Windows 11 + Windows Live Captions | C# / WPF | .NET 8</p>
+  <p><a href="https://github.com/Me-in-U/Live-Captions-Rain/releases/latest/download/LiveCaptionsRain.exe"><strong>Download for Windows</strong></a> | <a href="https://github.com/Me-in-U/Live-Captions-Rain/releases">Release history</a></p>
+</div>
 
 Live Captions Rain is a Windows WPF app that turns Windows Live Captions into a physics-based word overlay. Caption words fall over the selected monitor, pile up on the screen floor, and can optionally stack on visible desktop window tops.
 

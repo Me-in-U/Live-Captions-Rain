@@ -1,6 +1,12 @@
 [English](../../README.md) | [한국어](README.ko.md)
 
-# Live Captions Rain
+<div align="center">
+  <img src="../../docs/assets/app-icon.png" width="88" alt="Live Captions Rain" />
+  <h1>Live Captions Rain</h1>
+  <p>실시간 자막 속 단어가 비처럼 떨어져 바탕 화면에 쌓입니다.</p>
+  <p>지원 환경 | Windows 11 + Windows Live Captions | C# / WPF | .NET 8</p>
+  <p><a href="https://github.com/Me-in-U/Live-Captions-Rain/releases/latest/download/LiveCaptionsRain.exe"><strong>Windows용 다운로드</strong></a> | <a href="https://github.com/Me-in-U/Live-Captions-Rain/releases">릴리스 기록</a></p>
+</div>
 
 Live Captions Rain은 Windows Live Captions 단어를 물리 기반 오버레이로 떨어뜨리는 Windows WPF 앱입니다. 캡션 단어가 선택한 모니터 위에서 떨어지고, 화면 바닥에 쌓이며, 선택적으로 보이는 데스크톱 창 상단에도 쌓일 수 있습니다.
 
